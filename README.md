@@ -1,24 +1,26 @@
-<div align="center">
+<p align="center"><img src="assets/header.svg" width="100%" alt="NSE Tool — Stocks Aerial View — A Windows desktop app that pulls live NSE stock prices and shows Pivot, Resistance and DMA levels for the stock you pick." /></p>
 
-# 📈 NSE Tool — Stocks Aerial View
+<div align="center">
 
 **A Windows desktop app that pulls live NSE stock prices and shows Pivot, Resistance and DMA levels for the stock you pick.**
 
 <br/>
 
-<img src="https://img.shields.io/badge/C%23-1e293b?style=for-the-badge&logo=csharp&logoColor=38bdf8" alt="C#" />
-<img src="https://img.shields.io/badge/.NET-1e293b?style=for-the-badge&logo=dotnet&logoColor=38bdf8" alt=".NET" />
-<img src="https://img.shields.io/badge/Windows-1e293b?style=for-the-badge&logo=windows&logoColor=38bdf8" alt="Windows" />
+<img src="https://img.shields.io/badge/C%23-ea580c?style=for-the-badge&logo=csharp&logoColor=fff7ed" alt="C#" />
+<img src="https://img.shields.io/badge/.NET-ea580c?style=for-the-badge&logo=dotnet&logoColor=fff7ed" alt=".NET" />
+<img src="https://img.shields.io/badge/Windows-ea580c?style=for-the-badge&logo=windows&logoColor=fff7ed" alt="Windows" />
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## ✨ Overview
 
 **NSE Tool** is a C# Windows application that scrapes live NSE stock prices and calculates Pivot points, Resistance levels and DMA (daily moving average) for your selected stock.
 
 ---
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 Usage
 
@@ -30,24 +32,14 @@
 
 ---
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## 🛠️ Built with
 
 C# / .NET, with Guna.UI2 (UI), Leaf.xNet (HTTP) and Newtonsoft.Json.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,windows&theme=dark" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,windows&theme=light" alt="Stack" />
 </p>
----
 
-<div align="center">
-
-<sub>Built by <b>Bhikan Deshmukh</b> — AI agents · e-commerce automation · dashboards · apps</sub>
-
-<br/><br/>
-
-<a href="mailto:thebhikandeshmukh@gmail.com"><img src="https://img.shields.io/badge/Email-1e293b?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/bhikanbeshmukh/"><img src="https://img.shields.io/badge/LinkedIn-1e293b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
-<a href="https://t.me/bhikan_deshmukh"><img src="https://img.shields.io/badge/Telegram-1e293b?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram" /></a>
-<a href="https://github.com/bhikandeshmukh"><img src="https://img.shields.io/badge/GitHub-1e293b?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" /></a>
-
-</div>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="" /></p>
